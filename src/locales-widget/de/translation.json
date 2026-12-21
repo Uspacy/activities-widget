@@ -5,6 +5,8 @@
   "nextActivities": "Bevorstehende Aktivitäten",
   "nextEventIn": "Nächstes Ereignis in",
   "minutes": "Min",
+  "hours": "Std",
+  "days": "Tg",
   "noActivitiesMessage": "Hier werden Aktivitäten angezeigt, die in Kürze geplant sind.",
   "noActivitiesCTA": "Erstellen Sie jetzt eine Aktivität!",
   "addActivity": "Aktivität hinzufügen",

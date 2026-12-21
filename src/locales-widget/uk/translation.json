@@ -5,6 +5,8 @@
   "nextActivities": "Найближчі справи",
   "nextEventIn": "Наступна подія через",
   "minutes": "хв",
+  "hours": "год",
+  "days": "дн",
   "noActivitiesMessage": "Тут відображатимуться справи, заплановані на найближчий час.",
   "noActivitiesCTA": "Створіть справу просто зараз!",
   "addActivity": "Додати справу",

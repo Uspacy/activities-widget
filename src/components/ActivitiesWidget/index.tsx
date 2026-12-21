@@ -24,6 +24,7 @@ import { ReactComponent as CallIcon } from '../../static/images/phone.svg';
 import { ReactComponent as MeetingRoomIcon } from '../../static/images/users.svg';
 import { ReactComponent as ZoomIcon } from '../../static/images/zoom.svg';
 // Local
+import { formatCountdown } from './countdown';
 import { Activity, ActivityPriority, ActivityProvider, ActivityStatus, ActivityType } from './types';
 import {
 	ActivityContent,
@@ -266,9 +267,7 @@ const ActivitiesWidget: FC = () => {
 				{minutesUntilNext > 0 && (
 					<NextEventContainer>
 						<NextEventText>{t('nextEventIn')}:</NextEventText>
-						<CountdownTime>
-							{minutesUntilNext} {t('minutes')}
-						</CountdownTime>
+						<CountdownTime>{formatCountdown(minutesUntilNext, t)}</CountdownTime>
 					</NextEventContainer>
 				)}
 			</Header>

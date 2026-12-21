@@ -66,6 +66,7 @@
     "dev": "cross-env NODE_ENV=development webpack serve",
     "eslint": "eslint -c .eslintrc.js src/ --max-warnings=0",
     "eslint:fix": "npm run eslint -- --fix",
+    "test": "node --test \"test/**/*.test.mjs\"",
     "prepare": "husky install"
   },
   "browserslist": {
